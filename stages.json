@@ -1,0 +1,24 @@
+{
+    "stages": [
+        {"stageID" : 1,
+        "x" : 16, 
+        "y" : 16, 
+        "enemies_enabled" : true,
+        "highscore" : 65, 
+        "difficulty" : "easy", 
+        "speed" : 50
+        },
+        
+        {"stageID" : 2,
+        "x" : 16, 
+        "y" : 16, 
+        "enemies_enabled" : true,
+        "highscore" : 0, 
+        "difficulty" : "medium", 
+        "speed" : 200
+        }
+
+
+    ]
+
+}
